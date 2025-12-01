@@ -1,9 +1,11 @@
 ---
 period: 500
-rows: 20
-cols: 100
+#rows: 20
+#cols: 100
+rows: 5
+cols: 15
 showRows: 5
-showCols: 40
+showCols: 20
 consoleCellWith: 2
 percentAnimalSlim: 5
 percentPlantGrow: 25
